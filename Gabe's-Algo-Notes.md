@@ -9,3 +9,6 @@ https://tslearn.readthedocs.io/en/stable/auto_examples/clustering/plot_kmeans.ht
 
 Fromatting time series
 https://tslearn.readthedocs.io/en/stable/gettingstarted.html#time-series-format
+
+## More
+https://blog.newrelic.com/product-news/optimizing-k-means-clustering/
