@@ -1,5 +1,3 @@
-# Unfinished
-
 Data will be sent between the backend and frontend in JSON format.
 
 ## For DB Info
@@ -10,12 +8,21 @@ http://website.com/get/db
 The server should return a list of databases in the format:
 ```
 {
-  dbs: ["db1", "db2", "db3"]
+  dbs: [<dbName1:string>, <dbName3:string>, <dbName3:string>]
 }
 ```
 
 ## Attributes
-After the user selects a 
+After the user selects a database, the client will make another GET request to an endpoint, say
+```
+http://website.com/get/attr/db1
+```
+The server will respond with JSON with the structure containing all the attributes:
+```
+{
+  attrs: [<attr1:string>, <attr2:string>, <attr3:string>, ...]
+}
+```
 
 ## To receive, process, and return data
 When the user submits data, the client will send the data in the body of a POST request. The endpoint could be:
@@ -25,11 +32,39 @@ http://website.com/post/process
 The POST body will have data in the form of:
 ```
 {
-  time: <int>,
+  time: <number>,
   proxAttrs: [
     {
-      name: 
+      name: "rad",
+      weight: <number>
+    },
+    {
+      name: "lumin",
+      weight: <number>
     }
-  ]
+  ],
+  divAttrs: [
+    {
+      name: "mass",
+      weight: <number>
+    },
+    {
+      name: "teff",
+      weight: <number>
+    }
+  ],
+}
+```
+And the server response will contain data about the clustering algorithm. I'm not sure what information we will get, but to get you started:
+```
+{
+  chartBase64: <str>,
+  data: {
+    numClusters: <int>,
+    avgNodesPerCluster: <int>,
+    minNodesPerCluster: <int>,
+    maxNodesPerCluster: <int>,
+    ...
+  }
 }
 ```
