@@ -33,6 +33,7 @@ The POST body will have data in the form of:
 ```
 {
   time: <number>,
+  cluster: <number>,
   proxAttrs: [
     {
       name: "rad",
