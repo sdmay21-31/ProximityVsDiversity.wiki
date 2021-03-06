@@ -32,25 +32,26 @@ http://website.com/post/process
 The POST body will have data in the form of:
 ```
 {
+  db: <string>
   time: <number>,
   cluster: <number>,
   proxAttrs: [
     {
-      name: "rad",
+      name: <string>,
       weight: <number>
     },
     {
-      name: "lumin",
+      name: <string>,
       weight: <number>
     }
   ],
   divAttrs: [
     {
-      name: "mass",
+      name: <string>,
       weight: <number>
     },
     {
-      name: "teff",
+      name: <string>,
       weight: <number>
     }
   ],
