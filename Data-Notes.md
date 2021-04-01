@@ -8,3 +8,4 @@ With the new requirements
 - Max amount of nodes in simulation 1001
 - Min amount of nodes in simulation 1
 - Total simulations 36,000
+- Different file_ids = 12
